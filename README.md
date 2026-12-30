@@ -2,7 +2,7 @@
 Monthly PSI drift diagnosis, Kitagawa default-rate decomposition, 50%-volume lending rule comparison, and +15% loss stress testing on credit applicants.
 
 
-# Week 9 — Diagnose Drift and Compare Lending Value
+# Diagnose Drift and Compare Lending Value
 
 Analysis of population shift, default-rate decomposition, lending policy comparison at 50% volume, and loss stress testing.
 
